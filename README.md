@@ -8,15 +8,13 @@
 
 ## 下载和安装
 
-适用于 Windows 版游戏。先退出游戏，下载 [Atelier-Standalone-v12.zip](mod/Atelier-Standalone-v12.zip) 并解压，将其中三个文件直接放到游戏目录的 `RaccoonGame/Content/Paks` 文件夹中。
+适用于 Windows 版。退出游戏，分别下载以下三个文件，保留原文件名。
 
-```text
-RaccoonGame-Atelier_Standalone_P.pak
-RaccoonGame-Atelier_Standalone_P.ucas
-RaccoonGame-Atelier_Standalone_P.utoc
-```
+- [RaccoonGame-Atelier_Standalone_P.pak](https://raw.githubusercontent.com/niconiconi-nico/Dumpster-Gang-Rocket-Raccoon/main/mod/RaccoonGame-Atelier_Standalone_P.pak)
+- [RaccoonGame-Atelier_Standalone_P.ucas](https://raw.githubusercontent.com/niconiconi-nico/Dumpster-Gang-Rocket-Raccoon/main/mod/RaccoonGame-Atelier_Standalone_P.ucas)
+- [RaccoonGame-Atelier_Standalone_P.utoc](https://raw.githubusercontent.com/niconiconi-nico/Dumpster-Gang-Rocket-Raccoon/main/mod/RaccoonGame-Atelier_Standalone_P.utoc)
 
-启动游戏后在皮肤界面查找 Atelier。更新时先移走旧版 Atelier 皮肤文件，避免多个版本同时覆盖同一游戏资源。卸载时退出游戏，移走上面三个文件。
+将三个文件直接放入游戏目录的 `RaccoonGame/Content/Paks`。启动游戏后在皮肤界面查找 Atelier。更新时先移走旧版 Atelier 皮肤文件，避免多个版本同时覆盖同一游戏资源。卸载时退出游戏，移走上面三个文件。
 
 ## V12 更新
 
@@ -34,4 +32,3 @@ RaccoonGame-Atelier_Standalone_P.utoc
 舞蹈预览使用 V12 打包模型、贴图和 LoveDance 动作渲染。
 
 浣熊模型、游戏资源、角色设计及其他第三方素材的权利归各自权利人所有。发布前请确认相关素材的来源及分发许可。
-
