@@ -1,14 +1,14 @@
 # Dumpster Gang 火箭浣熊皮肤 Mod
 
-为《浣熊模拟器》（Dumpster Gang）添加 Atelier 浣熊皮肤的玩家制作 Mod。当前文件为 V9（v3R9）。
+为《浣熊模拟器》（Dumpster Gang）添加 Atelier 浣熊皮肤的玩家制作 Mod。当前文件为 V12。
 
-![V9 模型预览](preview/Atelier-v3R9-verify.png)
+![V12 模型预览](preview/Atelier-v12.png)
 
-上图展示 V9 的模型细节。该皮肤可在游戏中使用。
+上图展示 V12 的模型细节。该皮肤可在游戏中使用。
 
 ## 下载和安装
 
-适用于 Windows 版游戏。先退出游戏，下载 [Atelier-Standalone-v3R9.zip](mod/Atelier-Standalone-v3R9.zip) 并解压，将其中三个文件直接放到游戏目录的 `RaccoonGame/Content/Paks` 文件夹中。
+适用于 Windows 版游戏。先退出游戏，下载 [Atelier-Standalone-v12.zip](mod/Atelier-Standalone-v12.zip) 并解压，将其中三个文件直接放到游戏目录的 `RaccoonGame/Content/Paks` 文件夹中。
 
 ```text
 RaccoonGame-Atelier_Standalone_P.pak
@@ -17,6 +17,11 @@ RaccoonGame-Atelier_Standalone_P.utoc
 ```
 
 启动游戏后在皮肤界面查找 Atelier。更新时先移走旧版 Atelier 皮肤文件，避免多个版本同时覆盖同一游戏资源。卸载时退出游戏，移走上面三个文件。
+
+## V12 更新
+
+- 重建胸前实心徽章，调整红领巾与颈部的衔接。
+- 优化正面装甲、装备质感与护膝。
 
 ## LoveDance
 
