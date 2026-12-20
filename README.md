@@ -30,4 +30,3 @@ RaccoonGame-Atelier_Standalone_P.utoc
 
 浣熊模型、游戏资源、角色设计及其他第三方素材的权利归各自权利人所有。发布前请确认相关素材的来源及分发许可。
 
-
