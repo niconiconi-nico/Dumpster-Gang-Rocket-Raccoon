@@ -2,9 +2,9 @@
 
 为《浣熊模拟器》（Dumpster Gang）添加 Atelier 浣熊皮肤的玩家制作 Mod。当前文件为 V12。
 
-![V12 模型预览](preview/Atelier-v12.png)
+![V12 LoveDance 舞蹈预览](preview/Atelier-v12-dance.gif)
 
-上图展示 V12 的模型细节。该皮肤可在游戏中使用。
+上图展示 V12 皮肤搭配 LoveDance 的舞蹈效果。该皮肤可在游戏中使用。
 
 ## 下载和安装
 
@@ -31,7 +31,7 @@ RaccoonGame-Atelier_Standalone_P.utoc
 
 ## 预览与许可
 
-预览图由打包后的模型和贴图渲染。
+舞蹈预览使用 V12 打包模型、贴图和 LoveDance 动作渲染。
 
 浣熊模型、游戏资源、角色设计及其他第三方素材的权利归各自权利人所有。发布前请确认相关素材的来源及分发许可。
 
